@@ -10,7 +10,7 @@ A Security Operations Center (SOC) threat-hunting and log analysis project evalu
 * **Editor:** Visual Studio Code
 
 ## 📊 SOC Threat Dashboard
-![SOC Dashboard](soc_dashboard.png)
+![SOC Dashboard](SOC%20Cyber%20Attack%20Dashboard.png)
 
 ## 🔍 Key Security Insights
 1. **Incident Volume & Anomaly Baseline:** Analyzed **40,000 security events** across **40,000 unique source IPs** with an average anomaly score of **50.11**.
